@@ -22,10 +22,11 @@ sources:
       # - https://example-job-board.com/rss
 
 search_queries:
-  - "SAP CDS Views AMDP"
-  - "SAP Datasphere"
+  - "SAP CDS Views"
+  - "SAP Embedded Analytics"
   - "SAP Analytics Cloud"
   - "ABAP CDS"
+  - "AMDP"
 
 preferred_locations:
   - "Pune"
