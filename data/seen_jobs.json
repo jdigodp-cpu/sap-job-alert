@@ -1338,5 +1338,25 @@
     "score": 0.658,
     "bucket": "relevant",
     "notified_at": "2026-12-09T17:13:37.898834+00:00"
+  },
+  "rapidapi:jsearch:TE9rT25oTnBGR0J2WDNCYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVkpNUVdsM1ZHeFJOMHh0UlRGUVZEUnNYMUJHVGpnMmNXOVZaMlJ3VldsZlYyMUxURlJNVEdSdFRub3RTMjVtUW1aSGJucHJla1ZhWkVkWlMyUmZhM1Z6ZVRSUFoyVkhRbEYyUkhWMmMyNVNaMHM1T0VSR1dXMVRWelJsU1dSYU0zZFJWMmd5VTFWbmFVMVpZMnRCUVdoWWNtY3pkbTlyY25OTWVFY3lSamt5ZUU1c09VOFNGMnQyVFdGaE9HRklSMUIxVVc1bGMxQnpOa05XZDBGWkdpSkJTRTR3UlRkR1lXUm9la2xSUm1Od1drTnRiR0pJVnprMmJqbFBORVJ5UkZaMzplNmQxN2I5Mg": {
+    "title": "SAP SAC, SAP BPC",
+    "company": "Jade Global",
+    "location": "Pune, Maharashtra, IN",
+    "url": "https://in.linkedin.com/jobs/view/sap-sac-sap-bpc-at-jade-global-4498729319",
+    "source": "rapidapi",
+    "score": 0.786,
+    "bucket": "relevant",
+    "notified_at": "2026-12-10T18:47:01.084747+00:00"
+  },
+  "rapidapi:jsearch:cEk4U0Q1eWVYZ1BoVXlzMkFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZa2RsZVY4M1FYZHdhRzh0TUdaeGVIbHJUbU4xTkVac09USnFYMWgwWWpOMGVUWlFWbnBXTkc4MGJUWlJjMVJEVURWMlpYa3hNemh2UlZSUlJ6TjJjSEZIZWtaRVdteFVkV2sxZWs5UWJreFZWbGx1WVRWdVUydzRiV2RMU0hKT2VGZGxNRWxyUzJKWmNEVkZSWGhmT1RWMWRsaGtXVzFUTTJwekxWRkdSMXB1ZEhSSFIwa1NGMnQyVFdGaE9HRklSMUIxVVc1bGMxQnpOa05XZDBGWkdpSkJTRTR3UlRkSWFVeENWMVJmUTJwelpGOUViWEoyWlV0aVVuRnlMVFV0VjFGQjpmOGEzNGQ5Yw": {
+    "title": "SAP Datasphere development",
+    "company": "InfoSpeed Services, Inc.",
+    "location": "Mumbai, Maharashtra, IN",
+    "url": "https://in.linkedin.com/jobs/view/sap-datasphere-development-at-infospeed-services-inc-4500233257",
+    "source": "rapidapi",
+    "score": 0.33,
+    "bucket": "not_relevant",
+    "notified_at": "2026-12-10T18:47:01.084766+00:00"
   }
 }
