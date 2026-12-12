@@ -1388,5 +1388,25 @@
     "score": 0.33,
     "bucket": "not_relevant",
     "notified_at": "2026-12-11T19:59:52.128576+00:00"
+  },
+  "rapidapi:jsearch:TE9rT25oTnBGR0J2WDNCYUFBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxXblpDYWxaWlRUSjRSM0puTjFaZlJrVTJPR0pQWDJOeGQxWlhjWEUyV1hnMU9UTmpURmx5WnpWYWFTMVRVazF5TlZFeVEwdEhZVXd0ZGt0NFMxUkJSMjB0YlRabVQydEpaRE5aVldWTU5VODNWbGRuVDFaNk9XUlBkamxCWkcxQ05UQnFhREJ2UTJOWVIwOTZkREI2Y2taT1RHaEZhMkZ6WVVjeFF6STFOVEpLWlVneE0yTVNGMEphWTJSaE9IRTBTblZQTFRWUFZWQjNabmxQTFZGakdpSkJTRTR3UlRkR2IzSjVNbk15U2pFMllXWlNNV0ZMZW1OQk5YaHpaRGc1V1VaMzplNmQxN2I5Mg": {
+    "title": "SAP SAC, SAP BPC",
+    "company": "Jade Global",
+    "location": "Pune, Maharashtra, IN",
+    "url": "https://in.linkedin.com/jobs/view/sap-sac-sap-bpc-at-jade-global-4498729319",
+    "source": "rapidapi",
+    "score": 0.786,
+    "bucket": "relevant",
+    "notified_at": "2026-12-12T18:48:57.996040+00:00"
+  },
+  "rapidapi:jsearch:TGhWUWc4cFVBdnJGLW5BY0FBQUFBQT09OkVzd0JDb3dCUVVSRVlsZGxZVGRvZUhsS2RWb3pVMnhWUlZocFptVXphVlZDVmtOMFNHTTRNeTFUWjNSMkxUUmZNR1ZzY1ZwbWRYY3hXVVF0UnpNeFUxaDNNbTlDYlRsQlNUUlRNMWhTVlZvd2JISllWWG8wVjFWTlJreGhlR3A1T0dOV1ZYWTNNM0p1VGxwb1lUWnRWMDlYU2sxcGMwODVSRFY1TVROVmNXdEdTazUwVkZWaVVYQmFkRXBaWVVKbVZIb1NGMEphWTJSaE9IRTBTblZQTFRWUFZWQjNabmxQTFZGakdpSkJTRTR3UlRkSE1VWm5WR1o0YUVKWVpuTnNOREpyTjFnMFpqUlRPVFpOV1MxUjowYzkxMTFmYg": {
+    "title": "SAP BTP Datasphere Production Support Specialist",
+    "company": "Umanist NA",
+    "location": "Bengaluru, Karnataka, IN",
+    "url": "https://in.linkedin.com/jobs/view/sap-btp-datasphere-production-support-specialist-at-umanist-na-4500562151",
+    "source": "rapidapi",
+    "score": 0.658,
+    "bucket": "relevant",
+    "notified_at": "2026-12-12T18:48:57.996063+00:00"
   }
 }
